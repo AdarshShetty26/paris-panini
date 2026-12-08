@@ -515,3 +515,23 @@ p  { margin-bottom: 1rem; color: var(--text-soft); }
 .section-navy .timeline { border-left-color: rgba(255, 255, 255, 0.35); }
 .section-navy .timeline .year { color: var(--white); font-weight: 700; }
 .section-navy .timeline li::before { background: var(--white); }
+
+/* ---------- 19. Image placeholders (until real photos are added) ---------- */
+.img-placeholder {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 1rem;
+  border: 2px dashed rgba(40, 58, 139, 0.35);
+  border-radius: var(--radius);
+  background: var(--white);
+  color: var(--text-soft);
+  font-family: inherit;
+  font-size: 0.9rem;
+  font-weight: 500;
+}
+.hero-img { aspect-ratio: 4 / 3; }
+.dish-img.img-placeholder { border: 0; border-bottom: 2px dashed rgba(40, 58, 139, 0.35); border-radius: 0; }
+.gallery button.img-placeholder { background: var(--white); color: var(--text-soft); border: 2px dashed rgba(40, 58, 139, 0.35); }
+.gallery button.img-placeholder:nth-child(even) { background: var(--white); }
