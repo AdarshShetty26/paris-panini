@@ -4,8 +4,8 @@
 // =========================================================
 
 // ---------- Business details (edit here) ----------
-const PHONE = "+919901428604";
-const WHATSAPP = "919901428604";
+const PHONE = "+918047361213";
+const EMAIL = "mail@parispanini.com";
 const OPEN_TIME = "11:30";   // 24-hour format
 const CLOSE_TIME = "23:00";
 
@@ -73,22 +73,38 @@ if (statusBadge) {
 
 // ---------- 5. Menu: data, filter and search ----------
 // Each menu item is an object; the whole menu is an array of objects.
+// Prices in rupees (Half / Full for paninis), GST extra.
 const menuItems = [
-  { name: "Sophie", category: "Paninis", description: "Our most popular panini.", veg: false },
-  { name: "Laura", category: "Paninis", description: "A house favourite.", veg: false },
-  { name: "Estelle", category: "Paninis", description: "Grilled vegetables and mozzarella.", veg: true },
-  { name: "Chole Panini", category: "Paninis", description: "Spiced chickpeas in French bread.", veg: true },
-  { name: "Butter-Garlic Prawn", category: "Paninis", description: "Prawns in butter and garlic.", veg: false },
-  { name: "Grilled Wrap", category: "Wraps", description: "Fresh tortilla, grilled. Veg and non-veg options.", veg: false },
-  { name: "French Fries", category: "Sides", description: "Served with homemade tomato ketchup.", veg: true },
-  { name: "Peri Peri Fries", category: "Sides", description: "Fries with peri peri seasoning.", veg: true },
-  { name: "Homemade Dips", category: "Sides", description: "Made fresh every day.", veg: true },
-  { name: "Tiramisu", category: "Desserts", description: "Classic Italian dessert.", veg: true },
-  { name: "Crepe", category: "Desserts", description: "Sweet French crepe.", veg: true },
-  { name: "French Vanilla Biscuits", category: "Desserts", description: "Baked in-house.", veg: true },
-  { name: "Hot Chocolate", category: "Drinks", description: "Rich hot chocolate.", veg: true },
-  { name: "Coffee", category: "Drinks", description: "Freshly brewed coffee.", veg: true },
-  { name: "Kombucha", category: "Drinks", description: "Chilled kombucha.", veg: true }
+  { name: "Laura", category: "Paninis", description: "Fresh mozzarella, sun-dried tomatoes, creamy basil pesto.", price: "235 / 360", veg: true },
+  { name: "Sophie", category: "Paninis", description: "Marinated olives, feta, cucumber, fried onions, sriracha aioli.", price: "250 / 375", veg: true },
+  { name: "Estelle", category: "Paninis", description: "Roasted zucchini, bell pepper, fresh mozzarella, jalapeno, olive tapenade.", price: "260 / 395", veg: true },
+  { name: "Julie", category: "Paninis", description: "Herbed paneer, bell pepper, mozzarella, creamy pesto, onion rings.", price: "280 / 455", veg: true },
+  { name: "Mathieu", category: "Paninis", description: "Chicken dipped in French gravy, onion rings, garlic aioli. Served with French Dip.", price: "290 / 470", veg: false },
+  { name: "Hugo", category: "Paninis", description: "Fried chicken, fresh mozzarella, sun-dried tomatoes, basil, sriracha aioli.", price: "290 / 470", veg: false },
+  { name: "Michel", category: "Paninis", description: "Peri peri chicken, fresh mozzarella, sliced onion, garlic aioli.", price: "265 / 410", veg: false },
+  { name: "Jacques", category: "Paninis", description: "Garlic butter prawns, sun-dried tomatoes, lettuce, onion rings, garlic aioli.", price: "340 / 530", veg: false },
+  { name: "Roasted Veggies & Mozzarella", category: "Wraps", description: "Bell pepper, zucchini, jalapeno, mozzarella, olive tapenade.", price: "325", veg: true },
+  { name: "Herbed Paneer & Bell Pepper", category: "Wraps", description: "Herbed paneer, bell pepper, mozzarella, creamy pesto, onion rings.", price: "335", veg: true },
+  { name: "French Dipped Chicken", category: "Wraps", description: "Chicken in French roast gravy, onion rings, garlic aioli. Served with French Dip.", price: "345", veg: false },
+  { name: "Peri-Peri Chicken & Mozzarella", category: "Wraps", description: "Peri peri chicken, fresh mozzarella, sliced onion, garlic aioli.", price: "335", veg: false },
+  { name: "Classic Salted Fries", category: "Fries & Sides", description: "With homemade ketchup and roasted garlic mayo.", price: "280", veg: true },
+  { name: "Cajun Spiced Fries", category: "Fries & Sides", description: "With homemade ketchup and roasted garlic mayo.", price: "290", veg: true },
+  { name: "Cheese Fries", category: "Fries & Sides", description: "Fries with our in-house cheese sauce.", price: "310", veg: true },
+  { name: "Loaded Chicken Fries", category: "Fries & Sides", description: "Peri peri or crispy chicken, fried onions, cheese sauce.", price: "380", veg: false },
+  { name: "French Dip", category: "Fries & Sides", description: "Homemade dipping sauce made from chicken jus.", price: "80", veg: false },
+  { name: "Penne Arrabiata", category: "Pasta", description: "Spiced tomato sauce, grilled vegetables, olives, basil.", price: "410", veg: true },
+  { name: "Penne Alfredo", category: "Pasta", description: "Parmesan cream sauce, grilled vegetables, olives.", price: "420", veg: true },
+  { name: "Classic Mac & Cheese", category: "Pasta", description: "Macaroni in a creamy cheddar sauce.", price: "410", veg: true },
+  { name: "Caesar Salad", category: "Salads & Soups", description: "Romaine, olives, sun-dried tomatoes, parmesan, croutons. Classic / chicken / bacon.", price: "325 / 395 / 445", veg: false },
+  { name: "Truffled Mushroom Soup", category: "Salads & Soups", description: "Three mushrooms, truffle oil and feta, with house bread.", price: "230 / 320", veg: true },
+  { name: "Nutella Crepe", category: "Crepes & Desserts", description: "Eggless crepe with Nutella, whipped cream, almonds and vanilla ice cream.", price: "310", veg: true },
+  { name: "Salted Caramel & Biscuit Crepe", category: "Crepes & Desserts", description: "Salted caramel cream, whipped cream, biscuit chunks.", price: "310", veg: true },
+  { name: "Traditional Tiramisu", category: "Crepes & Desserts", description: "Classic Italian way, with coffee ice cream. Contains egg.", price: "340", veg: false },
+  { name: "Chunky Chocolate Cookie", category: "Crepes & Desserts", description: "Freshly baked, with dark chocolate chunks.", price: "190", veg: true },
+  { name: "European Hot Chocolate", category: "Drinks", description: "Dark and rich, with a French vanilla biscuit.", price: "330", veg: true },
+  { name: "Cold Coffee", category: "Drinks", description: "Classic or hazelnut.", price: "265 / 295", veg: true },
+  { name: "Homemade Ginger Ale", category: "Drinks", description: "Made in-house.", price: "230", veg: true },
+  { name: "French Vanilla Biscuit Shake", category: "Drinks", description: "Thick shake with our vanilla biscuits.", price: "300", veg: true }
 ];
 
 const menuContainer = document.querySelector("#menu-container");
@@ -109,7 +125,7 @@ function showMenu() {
   });
 
   // group the matching items by category
-  const categories = ["Paninis", "Wraps", "Sides", "Desserts", "Drinks"];
+  const categories = ["Paninis", "Wraps", "Fries & Sides", "Pasta", "Salads & Soups", "Crepes & Desserts", "Drinks"];
   let html = "";
 
   categories.forEach(function (category) {
@@ -119,7 +135,7 @@ function showMenu() {
     html += `<section class="menu-category"><h2>${category}</h2><div class="menu-list">`;
     itemsInCategory.forEach(function (item) {
       const vegTag = item.veg ? '<span class="tag">Veg</span>' : "";
-      html += `<article class="menu-item"><h3>${item.name}${vegTag}</h3><p>${item.description}</p></article>`;
+      html += `<article class="menu-item"><div class="menu-row"><h3>${item.name}${vegTag}</h3><span class="menu-price">Rs. ${item.price}</span></div><p>${item.description}</p></article>`;
     });
     html += "</div></section>";
   });
@@ -147,15 +163,15 @@ if (menuContainer) {
 const lightbox = document.querySelector(".lightbox");
 
 if (lightbox) {
-  const lightboxImg = lightbox.querySelector(".lightbox-img");
+  const lightboxImg = lightbox.querySelector("img");
   const lightboxText = lightbox.querySelector("p");
 
-  document.querySelectorAll(".gallery button").forEach(function (photo) {
-    photo.addEventListener("click", function () {
-      const style = getComputedStyle(photo);
-      lightboxImg.style.backgroundImage = style.backgroundImage;
-      lightboxImg.style.backgroundColor = style.backgroundColor;
-      lightboxText.textContent = photo.textContent;
+  document.querySelectorAll(".gallery button").forEach(function (button) {
+    button.addEventListener("click", function () {
+      const photo = button.querySelector("img");
+      lightboxImg.src = photo.src;
+      lightboxImg.alt = photo.alt;
+      lightboxText.textContent = photo.alt;
       lightbox.classList.add("open");
     });
   });
@@ -220,21 +236,23 @@ if (form) {
     }
     if (!isValid) return;
 
-    // build the WhatsApp message with a template literal
+    // build the email with a template literal
     const orderType = form.querySelector('input[name="order-type"]:checked').value;
     const people = form.querySelector("#people").value;
-    const text =
-`New enquiry from the website
-Name: ${name.value.trim()}
+    const subject = `Website enquiry: ${topic.value} - ${name.value.trim()}`;
+    const body =
+`Name: ${name.value.trim()}
 Phone: ${phone.value.trim()}
 Email: ${email.value.trim() || "-"}
 Topic: ${topic.value}
 Type: ${orderType}
 Date: ${dateInput.value || "-"}
 People: ${people || "-"}
-Message: ${message.value.trim()}`;
 
-    window.open(`https://wa.me/${WHATSAPP}?text=${encodeURIComponent(text)}`, "_blank");
+Message:
+${message.value.trim()}`;
+
+    window.location.href = `mailto:${EMAIL}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
     document.querySelector(".form-message").classList.add("show");
     form.reset();
   });
