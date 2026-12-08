@@ -22,8 +22,9 @@ HTML5 (semantic tags), CSS3 (Flexbox, Grid, media queries), plain JavaScript (DO
 Font: Google Sans (Google Fonts). Colours: Navy #283A8B, Red #E42320.
 
 ## Adding photos
-Save photos as WebP in `images/` with these names: `sophie.webp, estelle.webp, wrap.webp, fries.webp, cafe.webp, founder.webp, gallery-1.webp ... gallery-4.webp`.
-Until then, each slot shows a solid brand colour.
+Image slots are marked with dashed boxes and a label (for example "Food photo: Sophie panini").
+To add a photo, save it as WebP in `images/` and replace the dashed box with an `<img>` tag, for example:
+`<img src="images/sophie.webp" alt="Sophie panini">`
 
 ## Hosting (GitHub Pages)
 1. Create a public repository named `paris-panini`.
