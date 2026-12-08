@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact | Paris Panini, Indiranagar</title>
+  <meta name="description" content="Address, opening hours, map and enquiry form for Paris Panini, 12th Main, Indiranagar.">
+  <link rel="icon" href="images/favicon.png" type="image/png">
+  <!-- Google Fonts: Google Sans -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Google+Sans:wght@400..700&display=swap" rel="stylesheet">
+  <!-- External stylesheet -->
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/script.js" defer></script>
+</head>
+<body>
+  <div class="top-bar"></div>
+
+  <!-- Header and navigation (same on every page) -->
+  <header class="site-header">
+    <nav class="container nav">
+      <a class="logo" href="index.html">
+        <img src="images/logo-horizontal.webp" alt="Paris Panini - gourmet sandwiches and wraps" width="540" height="110">
+      </a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="nav-links">Menu</button>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="menu.html">Menu</a></li>
+        <li><a href="about.html">About Us</a></li>
+        <li><a href="contact.html" class="active">Contact</a></li>
+        <li><a class="btn btn-red" href="tel:+919901428604">Call to Order</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="page-head">
+      <div class="container">
+        <h1>Contact</h1>
+        <p>Address, opening hours and enquiries.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container contact-grid">
+        <!-- Left: details -->
+        <div>
+          <div class="info-block">
+            <h2>Address</h2>
+            <p>#2984, 12th Main Road, HAL 2nd Stage, Indiranagar, Bengaluru 560038</p>
+            <p><a href="https://www.google.com/maps/search/?api=1&query=Paris+Panini+12th+Main+Indiranagar+Bengaluru" target="_blank" rel="noopener">Get Directions</a></p>
+          </div>
+          <div class="info-block">
+            <h2>Phone and WhatsApp</h2>
+            <p><a href="tel:+919901428604">+91 99014 28604</a></p>
+          </div>
+          <div class="info-block">
+            <h2>Opening hours</h2>
+            <table class="hours">
+              <tr data-day="Monday"><th>Monday</th><td>11:30 AM - 11:00 PM</td></tr>
+              <tr data-day="Tuesday"><th>Tuesday</th><td>11:30 AM - 11:00 PM</td></tr>
+              <tr data-day="Wednesday"><th>Wednesday</th><td>11:30 AM - 11:00 PM</td></tr>
+              <tr data-day="Thursday"><th>Thursday</th><td>11:30 AM - 11:00 PM</td></tr>
+              <tr data-day="Friday"><th>Friday</th><td>11:30 AM - 11:00 PM</td></tr>
+              <tr data-day="Saturday"><th>Saturday</th><td>11:30 AM - 11:00 PM</td></tr>
+              <tr data-day="Sunday"><th>Sunday</th><td>11:30 AM - 11:00 PM</td></tr>
+            </table>
+            <span class="status" id="open-status">Open daily</span>
+          </div>
+          <iframe class="map" title="Map of Paris Panini, 12th Main, Indiranagar" loading="lazy"
+            src="https://maps.google.com/maps?q=Paris%20Panini%2012th%20Main%20Indiranagar%20Bengaluru&z=16&output=embed"></iframe>
+        </div>
+
+        <!-- Right: enquiry form -->
+        <div class="form-box" id="enquiry">
+          <h2>Send an enquiry</h2>
+          <p>For catering, bulk orders, events or feedback. We reply on WhatsApp.</p>
+
+          <form id="enquiry-form" action="#" novalidate>
+            <div class="form-row">
+              <div class="field">
+                <label for="name">Name *</label>
+                <input id="name" name="name" type="text" required minlength="2" autocomplete="name">
+                <p class="error"></p>
+              </div>
+              <div class="field">
+                <label for="phone">Phone *</label>
+                <input id="phone" name="phone" type="tel" required maxlength="10" placeholder="10-digit number" autocomplete="tel">
+                <p class="error"></p>
+              </div>
+            </div>
+
+            <div class="field">
+              <label for="email">Email</label>
+              <input id="email" name="email" type="email" autocomplete="email">
+              <p class="error"></p>
+            </div>
+
+            <div class="field">
+              <fieldset>
+                <legend>Order type</legend>
+                <div class="radio-group">
+                  <label><input type="radio" name="order-type" value="Dine-in" checked> Dine-in</label>
+                  <label><input type="radio" name="order-type" value="Takeaway"> Takeaway</label>
+                  <label><input type="radio" name="order-type" value="Delivery"> Delivery</label>
+                </div>
+              </fieldset>
+            </div>
+
+            <div class="form-row">
+              <div class="field">
+                <label for="topic">Topic *</label>
+                <select id="topic" name="topic" required>
+                  <option value="">Choose one</option>
+                  <option value="Catering">Catering</option>
+                  <option value="Bulk order">Bulk order</option>
+                  <option value="Group booking">Group booking</option>
+                  <option value="Feedback">Feedback</option>
+                  <option value="Other">Other</option>
+                </select>
+                <p class="error"></p>
+              </div>
+              <div class="field">
+                <label for="date">Date</label>
+                <input id="date" name="date" type="date">
+                <p class="error"></p>
+              </div>
+            </div>
+
+            <div class="field">
+              <label for="people">Number of people</label>
+              <input id="people" name="people" type="number" min="1" max="500">
+              <p class="error"></p>
+            </div>
+
+            <div class="field">
+              <label for="message">Message *</label>
+              <textarea id="message" name="message" required minlength="10"></textarea>
+              <p class="error"></p>
+            </div>
+
+            <button class="btn btn-red" type="submit">Send on WhatsApp</button>
+            <p class="form-message" role="status">Thank you. WhatsApp has opened with your message. If it did not open, please call +91 99014 28604.</p>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-navy">
+      <div class="container faq">
+        <h2>Frequently asked questions</h2>
+        <details><summary>Do you have vegetarian options?</summary><p>Yes. Vegetarian items are marked "Veg" on the menu.</p></details>
+        <details><summary>Do you deliver?</summary><p>Yes, through the major food delivery apps. You can also call to order a takeaway.</p></details>
+        <details><summary>Can I book a table?</summary><p>We are a walk-in café. For large groups, please send an enquiry.</p></details>
+        <details><summary>Do you cater for offices and events?</summary><p>Yes. Send an enquiry with the date and number of people.</p></details>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer (same on every page) -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <img class="footer-logo" src="images/logo-horizontal-blue.webp" alt="Paris Panini" width="540" height="104">
+          <p>Gourmet sandwiches and wraps, Indiranagar, Bengaluru.</p>
+        </div>
+        <div>
+          <h2>Pages</h2>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="menu.html">Menu</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <div>
+          <h2>Address</h2>
+          <p>#2984, 12th Main Road, HAL 2nd Stage, Indiranagar, Bengaluru 560038</p>
+        </div>
+        <div>
+          <h2>Contact</h2>
+          <ul>
+            <li><a href="tel:+919901428604">+91 99014 28604</a></li>
+            <li><a href="https://wa.me/919901428604" target="_blank" rel="noopener">WhatsApp</a></li>
+            <li><a href="https://www.google.com/maps/search/?api=1&query=Paris+Panini+12th+Main+Indiranagar+Bengaluru" target="_blank" rel="noopener">Get Directions</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; <span id="year">2026</span> Paris Panini</p>
+        <p>Open daily, 11:30 AM - 11:00 PM</p>
+      </div>
+    </div>
+  </footer>
+
+  <button class="back-to-top" type="button" aria-label="Back to top">&#8593;</button>
+
+  <!-- Mobile only: fixed bottom bar with the two main actions -->
+  <div class="mobile-bar">
+    <a href="https://www.google.com/maps/search/?api=1&query=Paris+Panini+12th+Main+Indiranagar+Bengaluru" target="_blank" rel="noopener">Directions</a>
+    <a href="tel:+919901428604">Call to Order</a>
+  </div>
+</body>
+</html>

@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Menu | Paris Panini, Indiranagar</title>
+  <meta name="description" content="Paninis, wraps, sides, desserts and drinks at Paris Panini, Indiranagar.">
+  <link rel="icon" href="images/favicon.png" type="image/png">
+  <!-- Google Fonts: Google Sans -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Google+Sans:wght@400..700&display=swap" rel="stylesheet">
+  <!-- External stylesheet -->
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/script.js" defer></script>
+</head>
+<body>
+  <div class="top-bar"></div>
+
+  <!-- Header and navigation (same on every page) -->
+  <header class="site-header">
+    <nav class="container nav">
+      <a class="logo" href="index.html">
+        <img src="images/logo-horizontal.webp" alt="Paris Panini - gourmet sandwiches and wraps" width="540" height="110">
+      </a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="nav-links">Menu</button>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="menu.html" class="active">Menu</a></li>
+        <li><a href="about.html">About Us</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li><a class="btn btn-red" href="tel:+919901428604">Call to Order</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="page-head">
+      <div class="container">
+        <h1>Menu</h1>
+        <p>Paninis, wraps, sides, desserts and drinks.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <!-- Category filter buttons (handled in script.js) -->
+        <div class="filters" id="filters">
+          <button class="filter-btn active" type="button" data-category="All">All</button>
+          <button class="filter-btn" type="button" data-category="Paninis">Paninis</button>
+          <button class="filter-btn" type="button" data-category="Wraps">Wraps</button>
+          <button class="filter-btn" type="button" data-category="Sides">Sides</button>
+          <button class="filter-btn" type="button" data-category="Desserts">Desserts</button>
+          <button class="filter-btn" type="button" data-category="Drinks">Drinks</button>
+        </div>
+        <input class="search" id="menu-search" type="search" placeholder="Search the menu" aria-label="Search the menu">
+
+        <!-- Menu items are added here by script.js -->
+        <div id="menu-container"></div>
+        <p class="no-results">No items found.</p>
+
+        <p class="note">Prices are available at the café and on delivery apps. Please tell us about any allergies when you order.</p>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer (same on every page) -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <img class="footer-logo" src="images/logo-horizontal-blue.webp" alt="Paris Panini" width="540" height="104">
+          <p>Gourmet sandwiches and wraps, Indiranagar, Bengaluru.</p>
+        </div>
+        <div>
+          <h2>Pages</h2>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="menu.html">Menu</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <div>
+          <h2>Address</h2>
+          <p>#2984, 12th Main Road, HAL 2nd Stage, Indiranagar, Bengaluru 560038</p>
+        </div>
+        <div>
+          <h2>Contact</h2>
+          <ul>
+            <li><a href="tel:+919901428604">+91 99014 28604</a></li>
+            <li><a href="https://wa.me/919901428604" target="_blank" rel="noopener">WhatsApp</a></li>
+            <li><a href="https://www.google.com/maps/search/?api=1&query=Paris+Panini+12th+Main+Indiranagar+Bengaluru" target="_blank" rel="noopener">Get Directions</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; <span id="year">2026</span> Paris Panini</p>
+        <p>Open daily, 11:30 AM - 11:00 PM</p>
+      </div>
+    </div>
+  </footer>
+
+  <button class="back-to-top" type="button" aria-label="Back to top">&#8593;</button>
+
+  <!-- Mobile only: fixed bottom bar with the two main actions -->
+  <div class="mobile-bar">
+    <a href="https://www.google.com/maps/search/?api=1&query=Paris+Panini+12th+Main+Indiranagar+Bengaluru" target="_blank" rel="noopener">Directions</a>
+    <a href="tel:+919901428604">Call to Order</a>
+  </div>
+</body>
+</html>
